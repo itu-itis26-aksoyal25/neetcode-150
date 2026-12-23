@@ -50,7 +50,7 @@ The goal is to master algorithmic patterns, data structures, and write clean, in
 | 13 | [Container With Most Water](https://neetcode.io/problems/max-water-container) | Two Pointers | [container_with_most_water.py](./02-two-pointers/container_with_most_water.py) | Medium |
 | 14 | [Trapping Rain Water](https://neetcode.io/problems/trapping-rain-water) | Two Pointers | *In Progress* | Hard |
 | 15 | [Valid Parentheses](https://neetcode.io/problems/validate-parentheses) | Stack | [valid_parentheses.py](./03-stack/valid_parentheses.py) | Easy |
-
+| 16 | [Min Stack](https://neetcode.io/problems/minimum-stack) | Stack | [min_stack.py](./03-stack/min_stack.py) | Medium |
 ---
 
 ### 🚀 Running Locally
